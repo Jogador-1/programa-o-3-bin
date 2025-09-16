@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Música</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        body {
+            background-color: rgb(226, 57, 57);
+        }
+    </style>
+    <div id="conteudo">
+    <h1>KISS</h1>
+    <img src="KISS.png" alt="">
+    <h2>Sobre</h2>
+    <p>Kiss foi uma banda de hard rock dos Estados Unidos, formada em Nova Iorque em 1973 por Paul Stanley e Gene Simmons. A banda passou por algumas mudanças de formações, sendo Stanley e Simmons os dois integrantes da formação original da banda a participarem de todas elas.</p>
+    <h2>Principais Músicas</h2>
+    <ul>
+        <li>I Was Made For Lovin' You</li>
+        <li>Rock and Roll All Nite</li>
+        <li>Forever</li>
+         <li>Lock it up</li>
+        <li>Love gun</li>
+        <li>Strutter</li>
+    </ul>
+</div>
+<button onclick="aumentarFonte()">Aumentar fonte</button>
+<button onclick="diminuirFonte()">Diminuir fonte</button>
+<script>
+    window.alert("Bem vindo a meu site")
+    let nome = window.prompt("Qual seu nome?")
+    window.alert("Prazer, " + nome)
+function aumentarFonte() {
+    let conteudo = document.getElementById("conteudo")
+    let elementos = conteudo.querySelectorAll("*"); // pega todos os elementos dentro do div 
+    elementos.forEach(el => {
+        let tamanhoAtual = window.getComputedStyle(el).fontSize;
+        let tamanhoNumero = parseFloat(tamanhoAtual);
+        el.style.fontSize = (tamanhoNumero + 2) + "px";
+    });
+function diminuirFonte() {
+    let conteudo = document.getElementByld("conteudo");
+    let elementos = conteudo.querySelectorAll("*");
+    elementos.forEach(el => {
+        let tamanhoAtual = window.getComputedStyle(el).fontSize;
+        let tamanhoNumero = parseFloat(tamanhoAtual);
+        el.style.fontSize = (tamanhoNumero - 2) + "px";
+    });
+}
+}
+</script>
+</body>
+</html>
